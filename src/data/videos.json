@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eq-ndma-areyouready",
+    "title": "Earthquake: Are you ready?",
+    "platform": "youtube",
+    "ytId": "A3_6Z0VMawA",
+    "source": "NDMA India",
+    "sourceUrl": "https://www.youtube.com/watch?v=A3_6Z0VMawA",
+    "lang": ["hi", "en"],
+    "hazards": ["earthquake"],
+    "regions": ["National"],
+    "captions": false
+  },
+  {
+    "id": "eq-nidm-dos-donts",
+    "title": "Do’s & Don’ts: Before, During & After an Earthquake",
+    "platform": "youtube",
+    "ytId": "XLrp2czggB8",
+    "source": "NIDM (Govt. of India)",
+    "sourceUrl": "https://www.youtube.com/watch?v=XLrp2czggB8",
+    "lang": ["hi"],
+    "hazards": ["earthquake"],
+    "regions": ["National"],
+    "captions": true
+  },
+  {
+    "id": "cy-ndma-what-to-do",
+    "title": "What to do before & during a Cyclone",
+    "platform": "youtube",
+    "ytId": "B9qR2e3xyJo",
+    "source": "NDMA India",
+    "sourceUrl": "https://www.youtube.com/watch?v=B9qR2e3xyJo",
+    "lang": ["hi"],
+    "hazards": ["cyclone"],
+    "regions": ["Coastal"],
+    "captions": false
+  },
+  {
+    "id": "cy-imd-doc",
+    "title": "Cyclone Warning & Management in India (Documentary)",
+    "platform": "youtube",
+    "ytId": "ET68Nozu2fo",
+    "source": "India Meteorological Department (IMD)",
+    "sourceUrl": "https://www.youtube.com/watch?v=ET68Nozu2fo",
+    "lang": ["en"],
+    "hazards": ["cyclone"],
+    "regions": ["National"],
+    "captions": false
+  },
+  {
+    "id": "ts-incois-tews",
+    "title": "Tsunami Early Warning Centre (short)",
+    "platform": "youtube",
+    "ytId": "7cQbuP_QIx4",
+    "source": "INCOIS (MoES, GoI)",
+    "sourceUrl": "https://www.youtube.com/watch?v=7cQbuP_QIx4",
+    "lang": ["en"],
+    "hazards": ["tsunami"],
+    "regions": ["Coastal"],
+    "captions": true
+  },
+  {
+    "id": "fl-ndma-after-flood",
+    "title": "Floods: What to do after a flood",
+    "platform": "youtube",
+    "ytId": "lJq1FLc5Bqc",
+    "source": "NDMA India",
+    "sourceUrl": "https://www.youtube.com/watch?v=lJq1FLc5Bqc",
+    "lang": ["hi"],
+    "hazards": ["flood"],
+    "regions": ["National", "Urban"],
+    "captions": false
+  },
+  {
+    "id": "fi-ndma-fire-safety",
+    "title": "Fire Safety: Basics & Guidelines",
+    "platform": "youtube",
+    "ytId": "JfinIZEpPyI",
+    "source": "NDMA India",
+    "sourceUrl": "https://www.youtube.com/watch?v=JfinIZEpPyI",
+    "lang": ["en"],
+    "hazards": ["fire"],
+    "regions": ["National"],
+    "captions": false
+  },
+  {
+    "id": "ss-unicef-school-safety",
+    "title": "School Safety Film (UNICEF India)",
+    "platform": "youtube",
+    "ytId": "5eJN501vfJU",
+    "source": "UNICEF India",
+    "sourceUrl": "https://www.youtube.com/watch?v=5eJN501vfJU",
+    "lang": ["hi", "en"],
+    "hazards": ["all", "school-safety"],
+    "regions": ["National"],
+    "captions": true
+  },
+  {
+    "id": "all-undrr-drr-vs-drm",
+    "title": "DRR vs DRM: What’s the difference?",
+    "platform": "youtube",
+    "ytId": "nKkzLx7vEco",
+    "source": "UNDRR",
+    "sourceUrl": "https://www.youtube.com/watch?v=nKkzLx7vEco",
+    "lang": ["en"],
+    "hazards": ["all"],
+    "regions": ["Global"],
+    "captions": true
+  },
+  {
+    "id": "prep-gsdma-gujarati",
+    "title": "Preparedness PSA (Gujarati)",
+    "platform": "youtube",
+    "ytId": "7gmAtZ1De5w",
+    "source": "GSDMA, Govt. of Gujarat",
+    "sourceUrl": "https://www.youtube.com/watch?v=7gmAtZ1De5w",
+    "lang": ["gu"],
+    "hazards": ["all"],
+    "regions": ["Gujarat"],
+    "captions": false
+  }
+]

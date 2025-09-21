@@ -2,11 +2,12 @@ import React, { createContext, useContext, useEffect, useMemo, useState } from '
 import { loadProgress, saveProgress } from '../utils/storage.js';
 
 /**
- * Shape:
+ * Shape in localStorage:
  * {
  *   [moduleId]: {
  *     stepsCompleted: { [index]: true },
- *     quiz: { completed: boolean, score: number, total: number }
+ *     quiz: { completed: boolean, score: number, total: number },
+ *     videos: { [videoId]: true } // watched
  *   }
  * }
  */
@@ -25,15 +26,21 @@ export function ProgressProvider({ children }) {
 
   const api = useMemo(() => ({
     progress,
+
     initModule: (moduleId) => {
       setProgress(prev => prev[moduleId] ? prev : {
         ...prev,
-        [moduleId]: { stepsCompleted: {}, quiz: { completed: false, score: 0, total: 0 } }
+        [moduleId]: {
+          stepsCompleted: {},
+          quiz: { completed: false, score: 0, total: 0 },
+          videos: {}
+        }
       });
     },
+
     toggleStep: (moduleId, index, isDone) => {
       setProgress(prev => {
-        const mod = prev[moduleId] || { stepsCompleted: {}, quiz: { completed: false, score: 0, total: 0 } };
+        const mod = prev[moduleId] || { stepsCompleted: {}, quiz: { completed: false, score: 0, total: 0 }, videos: {} };
         return {
           ...prev,
           [moduleId]: {
@@ -43,9 +50,24 @@ export function ProgressProvider({ children }) {
         };
       });
     },
+
+    /** Mark a video watched/unwatched for a specific module */
+    toggleVideo: (moduleId, videoId, isDone) => {
+      setProgress(prev => {
+        const mod = prev[moduleId] || { stepsCompleted: {}, quiz: { completed: false, score: 0, total: 0 }, videos: {} };
+        return {
+          ...prev,
+          [moduleId]: {
+            ...mod,
+            videos: { ...mod.videos, [videoId]: isDone }
+          }
+        };
+      });
+    },
+
     setQuizResult: (moduleId, score, total) => {
       setProgress(prev => {
-        const mod = prev[moduleId] || { stepsCompleted: {}, quiz: { completed: false, score: 0, total: 0 } };
+        const mod = prev[moduleId] || { stepsCompleted: {}, quiz: { completed: false, score: 0, total: 0 }, videos: {} };
         return {
           ...prev,
           [moduleId]: {
@@ -55,6 +77,7 @@ export function ProgressProvider({ children }) {
         };
       });
     },
+
     resetModule: (moduleId) => {
       setProgress(prev => {
         const copy = { ...prev };
@@ -62,21 +85,24 @@ export function ProgressProvider({ children }) {
         return copy;
       });
     },
-    getModulePercent: (moduleId, totalSteps) => {
+
+    /**
+     * Overall % for a module = (done steps + quiz + videos) / (totalSteps + 1 + totalVideos)
+     * Backward-compatible: if totalVideos is omitted, it behaves like earlier.
+     */
+    getModulePercent: (moduleId, totalSteps, totalVideos = 0) => {
       const mod = progress[moduleId];
-      if (!mod) return 0;
-      const completedSteps = Object.values(mod.stepsCompleted || {}).filter(Boolean).length;
-      const unitsDone = completedSteps + (mod.quiz?.completed ? 1 : 0);
-      const unitsTotal = totalSteps + 1; // +1 for quiz
+      const quizDone = mod?.quiz?.completed ? 1 : 0;
+      const doneSteps = mod ? Object.values(mod.stepsCompleted || {}).filter(Boolean).length : 0;
+      const doneVideos = mod ? Object.values(mod.videos || {}).filter(Boolean).length : 0;
+      const unitsDone = doneSteps + quizDone + Math.min(doneVideos, totalVideos);
+      const unitsTotal = (totalSteps || 0) + 1 + (totalVideos || 0);
+      if (unitsTotal <= 0) return 0;
       return Math.round((unitsDone / unitsTotal) * 100);
     }
   }), [progress]);
 
-  return (
-    <ProgressContext.Provider value={api}>
-      {children}
-    </ProgressContext.Provider>
-  );
+  return <ProgressContext.Provider value={api}>{children}</ProgressContext.Provider>;
 }
 
 export function useProgress() {

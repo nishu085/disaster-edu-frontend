@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ndma",
+    "name": "NDMA India",
+    "summary": "National Disaster Management Authority — guidelines, advisories, school safety.",
+    "url": "https://ndma.gov.in/",
+    "badge": "Govt of India",
+    "emoji": "🛡️"
+  },
+  {
+    "id": "ndrf",
+    "name": "NDRF",
+    "summary": "National Disaster Response Force — response readiness, community awareness.",
+    "url": "https://ndrf.gov.in/",
+    "badge": "Response",
+    "emoji": "🚑"
+  },
+  {
+    "id": "imd",
+    "name": "IMD",
+    "summary": "India Meteorological Department — cyclone warnings, weather alerts.",
+    "url": "https://mausam.imd.gov.in/",
+    "badge": "Forecasts",
+    "emoji": "🛰️"
+  },
+  {
+    "id": "incois",
+    "name": "INCOIS TEWS",
+    "summary": "Tsunami Early Warning Centre — bulletins for Indian Ocean.",
+    "url": "https://www.incois.gov.in/",
+    "badge": "Coastal",
+    "emoji": "🌊"
+  },
+  {
+    "id": "nidm",
+    "name": "NIDM",
+    "summary": "National Institute of Disaster Management — training, school safety material.",
+    "url": "https://nidm.gov.in/",
+    "badge": "Training",
+    "emoji": "🎓"
+  },
+  {
+    "id": "unicef",
+    "name": "UNICEF India",
+    "summary": "Child‑focused disaster risk education and school safety films.",
+    "url": "https://www.unicef.org/india/",
+    "badge": "Education",
+    "emoji": "🧒"
+  }
+]
