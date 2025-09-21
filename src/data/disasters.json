@@ -1,0 +1,181 @@
+[
+  {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "emoji": "🌎",
+    "color": "#ef4444",
+    "summary": "Sudden shaking of the ground caused by movement of the Earth's crust.",
+    "basics": [
+      {
+        "title": "What is an Earthquake?",
+        "content": "Ground shaking due to tectonic movements. Secondary hazards include landslides and tsunamis (coastal)."
+      },
+      {
+        "title": "Before it Happens",
+        "content": "Secure heavy furniture, prepare a family meetup plan, know safe spots (under sturdy table, away from glass)."
+      }
+    ],
+    "steps": [
+      { "title": "Drop", "content": "Drop to your hands and knees to avoid being knocked over." },
+      { "title": "Cover", "content": "Take cover under a sturdy table/desk, protect head and neck." },
+      { "title": "Hold On", "content": "Hold on to the shelter until shaking stops." },
+      { "title": "After Shaking", "content": "Evacuate carefully, check for injuries, avoid elevators, expect aftershocks." }
+    ],
+    "regionTips": [
+      {
+        "region": "Himalayan/North India",
+        "tips": [
+          "Expect stronger shaking; practice frequent drills.",
+          "Keep a go-bag ready due to higher seismic risk."
+        ]
+      },
+      {
+        "region": "Urban High-Rise",
+        "tips": [
+          "Do not use elevators; use stairs only.",
+          "If no sturdy table, sit near an interior wall and cover head/neck."
+        ]
+      },
+      {
+        "region": "Coastal India (Tsunami Risk)",
+        "tips": [
+          "If shaking is strong or prolonged, move inland or to higher ground after shaking stops.",
+          "Follow official tsunami alerts."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "id": "eq-q1",
+        "question": "During an earthquake indoors, what should you do first?",
+        "options": ["Run outside quickly", "Drop, Cover, and Hold On", "Use the elevator to get down", "Stand under a door frame"],
+        "answerIndex": 1,
+        "explanation": "Most injuries occur due to falling objects. Drop, Cover, Hold On is safest."
+      },
+      {
+        "id": "eq-q2",
+        "question": "After shaking stops in a high-rise, what is recommended?",
+        "options": ["Use elevator immediately", "Wait for rescue only", "Use stairs to evacuate cautiously", "Jump from window if fire"],
+        "answerIndex": 2,
+        "explanation": "Elevators can fail after quakes; use stairs and watch for hazards."
+      }
+    ]
+  },
+  {
+    "id": "flood",
+    "name": "Flood",
+    "emoji": "🌊",
+    "color": "#0ea5e9",
+    "summary": "Overflow of water that submerges land, common during monsoon or dam releases.",
+    "basics": [
+      {
+        "title": "What is a Flood?",
+        "content": "Temporary overflow of water onto land that is normally dry."
+      },
+      {
+        "title": "Before a Flood",
+        "content": "Know local flood-prone zones, keep emergency kit, store documents in waterproof pouches."
+      }
+    ],
+    "steps": [
+      { "title": "Stay Informed", "content": "Monitor official alerts and local warnings." },
+      { "title": "Turn Off Utilities", "content": "Electricity and gas if instructed—avoid electrocution risk." },
+      { "title": "Avoid Floodwaters", "content": "Do not walk or drive through moving water." },
+      { "title": "Evacuate Early", "content": "Move to higher ground if told to evacuate." }
+    ],
+    "regionTips": [
+      {
+        "region": "Assam/Northeast",
+        "tips": [
+          "Seasonal riverine floods; prepare elevated storage for essentials.",
+          "Keep boats/rafts identified by local authorities."
+        ]
+      },
+      {
+        "region": "Western Ghats",
+        "tips": [
+          "Beware of landslides during heavy rain.",
+          "Stay away from steep slopes; follow slope-stability advisories."
+        ]
+      },
+      {
+        "region": "Urban (Stormwater)",
+        "tips": [
+          "Avoid underpasses/low-lying parking.",
+          "Park vehicles on higher ground before intense rain."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "id": "fl-q1",
+        "question": "It’s safest to drive through floodwater if it seems shallow.",
+        "options": ["True", "False"],
+        "answerIndex": 1,
+        "explanation": "Just 15–30 cm of moving water can sweep a small car away."
+      },
+      {
+        "id": "fl-q2",
+        "question": "What should you do if advised to evacuate?",
+        "options": ["Finish errands first", "Evacuate early to higher ground", "Wait for water to rise more"],
+        "answerIndex": 1,
+        "explanation": "Leaving early reduces risk; routes may close quickly."
+      }
+    ]
+  },
+  {
+    "id": "fire",
+    "name": "Fire",
+    "emoji": "🔥",
+    "color": "#f59e0b",
+    "summary": "Uncontrolled burning that can spread rapidly indoors or outdoors.",
+    "basics": [
+      {
+        "title": "What is a Fire Emergency?",
+        "content": "A situation where fire threatens life or property."
+      },
+      {
+        "title": "Before a Fire",
+        "content": "Install smoke alarms, know escape routes, keep extinguishers (ABC type) accessible."
+      }
+    ],
+    "steps": [
+      { "title": "Raise Alarm", "content": "Shout FIRE; activate alarm; call emergency services." },
+      { "title": "Evacuate Safely", "content": "Crawl low under smoke; close doors behind you." },
+      { "title": "Do Not Use Elevators", "content": "Use stairs only; check doors for heat before opening." },
+      { "title": "Stop, Drop, Roll", "content": "If clothes catch fire, stop moving, drop, and roll to smother flames." }
+    ],
+    "regionTips": [
+      {
+        "region": "Laboratories/Workshops",
+        "tips": [
+          "Know location of fire blankets and chemical-specific extinguishers.",
+          "Never use water on electrical or oil fires."
+        ]
+      },
+      {
+        "region": "Dormitories",
+        "tips": [
+          "Keep corridors clear; no cooking in restricted areas.",
+          "Participate in regular evacuation drills."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "id": "fi-q1",
+        "question": "If clothing catches fire, the correct sequence is:",
+        "options": ["Run to find help", "Stop, Drop, and Roll", "Jump under a blanket only"],
+        "answerIndex": 1,
+        "explanation": "Stop, Drop, Roll starves the fire of oxygen."
+      },
+      {
+        "id": "fi-q2",
+        "question": "Which extinguisher is generally suitable for multiple fire types in schools?",
+        "options": ["Type A only", "Type B only", "ABC multipurpose", "Water only"],
+        "answerIndex": 2,
+        "explanation": "ABC extinguishers cover ordinary combustibles, flammable liquids, and electrical fires."
+      }
+    ]
+  }
+]
